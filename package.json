@@ -1,0 +1,71 @@
+{
+  "name": "@blueheartsworkshop/canvas-compositor",
+  "version": "0.1.0",
+  "description": "Zero-dependency pure Canvas 2D / OffscreenCanvas multi-layer compositor and AI inpainting/outpainting export bundle builder.",
+  "keywords": [
+    "canvas",
+    "offscreen-canvas",
+    "compositor",
+    "layer-compositing",
+    "inpainting",
+    "outpainting",
+    "crop",
+    "export",
+    "typescript",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BlueHeartsWorkShop/canvas-compositor.git"
+  },
+  "homepage": "https://blueheartsworkshop.github.io/canvas-compositor/",
+  "bugs": {
+    "url": "https://github.com/BlueHeartsWorkShop/canvas-compositor/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.ko.md",
+    "CHANGELOG.md",
+    "CHANGELOG.ko.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check:pack": "publint run --strict && attw --pack ."
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.6",
+    "jsdom": "^26.0.0",
+    "publint": "^0.3.25",
+    "tsup": "^8.4.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
