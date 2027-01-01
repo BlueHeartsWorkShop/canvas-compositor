@@ -1,6 +1,6 @@
 {
   "name": "@blueheartsworkshop/canvas-compositor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency pure Canvas 2D / OffscreenCanvas multi-layer compositor and AI inpainting/outpainting export bundle builder.",
   "keywords": [
     "canvas",
